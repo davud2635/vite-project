@@ -1,6 +1,6 @@
 <div align="center">
 
-# Teton Care OS
+# Care OS
 ### Ambient Health Monitoring Dashboard
 
 A production-inspired clinical frontend application built with **React**, **TypeScript**, and **Tailwind CSS** — designed to demonstrate how ambient sensor telemetry empowers care teams to intervene faster, prevent falls, and operate with privacy by default.
@@ -19,7 +19,7 @@ A production-inspired clinical frontend application built with **React**, **Type
 
 ## Overview
 
-**Teton Care OS** was built as a portfolio showcase tailored to **Teton's** mission of redefining healthcare through ambient AI technology and high-craft product experiences. As populations age and care teams face growing pressure, interfaces must surface critical risk events immediately while keeping long-term preventive insights calm, legible, and actionable.
+**Care OS Care OS** was built as a portfolio showcase tailored to **Care OS's** mission of redefining healthcare through ambient AI technology and high-craft product experiences. As populations age and care teams face growing pressure, interfaces must surface critical risk events immediately while keeping long-term preventive insights calm, legible, and actionable.
 
 ---
 
