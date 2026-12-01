@@ -1019,7 +1019,7 @@ export default function App() {
                                 <div>
                                     <div className="flex items-center gap-2">
                                         <span className="font-semibold text-slate-900 tracking-tight text-base">
-                                            Teton Care
+                                            
                                         </span>
                                         <span className="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200/80">
                                             <span className="relative flex h-2 w-2">
