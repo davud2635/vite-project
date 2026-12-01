@@ -1,4 +1,5 @@
-﻿import React, { useState, useEffect, useMemo } from 'react';
+﻿import './App.css'
+import React, { useState, useEffect, useMemo } from 'react';
 import {
     Activity,
     AlertTriangle,
